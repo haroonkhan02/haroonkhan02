@@ -31,7 +31,7 @@ Each project is its own repo with tests, CI, a reproducible pipeline and a resul
 | Project | What it does | Headline result |
 |---|---|---|
 | [robot-arm-imitation-learning](https://github.com/haroonkhan02/robot-arm-imitation-learning) | MuJoCo pick-and-place learned from demonstrations: behaviour cloning vs my own ACT, with controls | ACT 99.0 % success on unseen layouts vs 0.1 % for a plain MLP |
-| [multi-object-tracking-bytetrack](https://github.com/haroonkhan02/multi-object-tracking-bytetrack) | Pedestrian tracking on MOT17: YOLO11x, own Kalman filter, SORT vs ByteTrack | HOTA 51.1 vs 48.9 for SORT, ID switches 269 vs 512 |
+| [multi-object-tracking-bytetrack](https://github.com/haroonkhan02/multi-object-tracking-bytetrack) | Pedestrian tracking on MOT17: YOLO11x, own Kalman filter, SORT vs ByteTrack | HOTA 51.9 vs 50.5 for SORT, ID switches 215 vs 360 |
 | [visual-odometry-slam](https://github.com/haroonkhan02/visual-odometry-slam) | RGB-D and monocular visual odometry with loop closure and pose-graph optimisation | TUM RGB-D trajectory error 1.4–8.8 cm with loop closure (4.8–19.2 cm without) |
 | [multiview-3d-reconstruction-blender](https://github.com/haroonkhan02/multiview-3d-reconstruction-blender) | Photos to 3D: SfM from scratch vs COLMAP, plane-sweep MVS, Poisson mesh, Blender render | 0.21–0.85 cm median camera error on the 3 ETH3D scenes it fully registers |
 | [construction-safety-lidar-vision](https://github.com/haroonkhan02/construction-safety-lidar-vision) | PPE detection with YOLO11 plus a LiDAR danger-zone monitor (RANSAC + DBSCAN) | PPE mAP@0.5 0.713; LiDAR alerts in 17/18 red-zone frames |
