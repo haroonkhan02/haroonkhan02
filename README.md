@@ -39,7 +39,7 @@ Each project is its own repo with tests, CI, a reproducible pipeline and a resul
 | [satellite-landuse-multispectral](https://github.com/haroonkhan02/satellite-landuse-multispectral) | Sentinel-2 land use on all 13 bands, and building change detection | EuroSAT 0.987 accuracy; LEVIR-CD change F1 0.890 |
 | [polyp-segmentation-unet](https://github.com/haroonkhan02/polyp-segmentation-unet) | Colon polyp segmentation with a U-Net and MC-dropout uncertainty maps | Kvasir-SEG test Dice 0.904 |
 | [lane-detection-classical-vs-deep](https://github.com/haroonkhan02/lane-detection-classical-vs-deep) | The same lane task solved with classical OpenCV and with a U-Net | TuSimple ego-lane accuracy 0.951 (deep) vs 0.773 (classical) |
-| [hand-gesture-control](https://github.com/haroonkhan02/hand-gesture-control) | Touchless mouse, slides and whiteboard from real-time hand tracking | ~8 ms per frame tracking on CPU |
+| [hand-gesture-control](https://github.com/haroonkhan02/hand-gesture-control) | Touchless mouse, slides and whiteboard from real-time hand tracking | ~3 ms per frame tracking on CPU |
 
 Some of these results come with caveats, and each README spells them out. For example,
 the voice agent's emergency rules catch only 45 % of emergencies on a held-out set, small
